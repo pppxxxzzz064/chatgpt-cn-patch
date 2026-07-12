@@ -1,0 +1,24 @@
+{
+  "name": "chatgpt-cn-patch",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Windows ChatGPT/Codex Desktop Chinese localization patch.",
+  "keywords": [
+    "chatgpt",
+    "codex",
+    "desktop",
+    "windows",
+    "chinese",
+    "localization",
+    "patch"
+  ],
+  "bin": {
+    "chatgpt-cn-patch": "./patch-chatgpt-cn.js"
+  },
+  "scripts": {
+    "check": "node --check patch-chatgpt-cn.js",
+    "status": "node patch-chatgpt-cn.js status",
+    "patch": "node patch-chatgpt-cn.js patch"
+  },
+  "license": "MIT"
+}
